@@ -1,4 +1,4 @@
-# Marvel Addon for Stremio (v1.3.0)
+# Marvel Addon for Stremio (v1.3.1)
 
 An unofficial, configurable **Marvel catalog addon for Stremio**, hosted as static files on GitHub Pages. No Deno server, API keys, npm dependencies, or video streams required.
 
@@ -19,7 +19,11 @@ The catalog data is based on [joaogonp/addon-marvel](https://github.com/joaogonp
 
 **Note:** Stremio handles movies and TV shows as separate catalog types. The website displays the combined MCU timeline and Road to Doomsday watch guide, but Stremio presents separate movie and TV show rows. Ordering depends on the upstream data and may be incomplete or outdated. This addon does **not** provide streams, video files, subtitles, or links to watch copyrighted material.
 
-## What's new in v1.3.0
+## What's new in v1.3.1
+
+**Cache refresh fix:** The watchlist, MCU timeline, and source statistics now bypass stale browser caches. This corrects the issue where the website displayed the updated 19-title description while still showing the previous 16-title checklist. Your watched titles stay saved in the browser.
+
+### Changes introduced in v1.3.0
 
 **Road to Doomsday has been refreshed for November 2026.** The watchlist now includes **19 titles: 15 movies and 4 TV series**.
 

@@ -2,6 +2,14 @@
 
 Notable updates to **Marvel Addon for Stremio**. The addon is an independent, unofficial fan project.
 
+## [1.3.1] — 2026-11-13
+
+### Fixed
+- Prevented the Road to Doomsday watchlist from displaying stale 16-title data after the 19-title v1.3.0 update.
+- Added versioned, no-store fetching for `road.json`, `stats.json`, and `timeline.json`, so browser caches cannot mask new content.
+- Preserved checked titles using the existing IMDb-based browser storage; users who watched all 16 previous titles will now see **16 / 19 watched**.
+- Updated the displayed version and automatic tests while keeping all Stremio manifest addresses unchanged.
+
 ## [1.3.0] — 2026-11-13
 
 ### Road to Doomsday watchlist refresh
