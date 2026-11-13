@@ -1,6 +1,6 @@
 {
   "title": "Road to Doomsday",
-  "editorialNote": "A fan-curated viewing guide based on a community suggestion and a Konbini article, not an official Marvel Studios watch order. Listed in the editorial viewing order, not chronological or release order.",
+  "editorialNote": "A fan-curated guide built on the 15-title Disney+ Countdown to Doomsday playlist, plus four editorial additions: WandaVision, Agatha All Along, VisionQuest and Spider-Man: Brand New Day. Not an official Marvel Studios required viewing order. Titles are grouped by story connections rather than release or chronological order.",
   "reference": "https://www.konbini.com/popculture/les-films-et-series-marvel-a-voir-ou-a-revoir-avant-de-decouvrir-avengers-doomsday/",
   "releases": {
     "fr": "2026-12-16",
@@ -57,6 +57,22 @@
       "chapter": "The Multiverse Saga"
     },
     {
+      "id": "tt15571732",
+      "title": "Agatha All Along",
+      "type": "series",
+      "releaseYear": "2024",
+      "chapter": "The Multiverse Saga",
+      "watchNote": "Continues the WandaVision trilogy"
+    },
+    {
+      "id": "tt23112594",
+      "title": "VisionQuest",
+      "type": "series",
+      "releaseYear": "2026",
+      "chapter": "The Multiverse Saga",
+      "watchNote": "Final chapter of the WandaVision trilogy"
+    },
+    {
       "id": "tt9140554",
       "title": "Loki",
       "type": "series",
@@ -77,6 +93,14 @@
       "type": "movie",
       "releaseYear": "2021",
       "chapter": "The Multiverse Saga"
+    },
+    {
+      "id": "tt22084616",
+      "title": "Spider-Man: Brand New Day",
+      "type": "movie",
+      "releaseYear": "2026",
+      "chapter": "The Multiverse Saga",
+      "watchNote": "Continues Spider-Man: No Way Home"
     },
     {
       "id": "tt9419884",
@@ -120,5 +144,7 @@
       "releaseYear": "2025",
       "chapter": "The Road Ahead"
     }
-  ]
+  ],
+  "officialPlaylist": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+  "lastReviewed": "2026-11-13"
 }

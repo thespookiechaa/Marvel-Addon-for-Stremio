@@ -1,4 +1,4 @@
-# Marvel Addon for Stremio (v1.2.0)
+# Marvel Addon for Stremio (v1.3.0)
 
 An unofficial, configurable **Marvel catalog addon for Stremio**, hosted as static files on GitHub Pages. No Deno server, API keys, npm dependencies, or video streams required.
 
@@ -14,22 +14,22 @@ The catalog data is based on [joaogonp/addon-marvel](https://github.com/joaogonp
 - Stremio `movie` and `series` catalogs using IMDb identifiers, designed to work alongside your other Stremio addons
 - Pagination (100 titles per page; `skip=100` and other routes)
 - A web-based MCU watch-order guide showing movies and TV shows together
-- **Road to Doomsday:** a curated list of 16 titles (14 movies and 2 TV series: WandaVision and Loki) presented in one combined watch order on the website, a live countdown to the film's release (France: December 16, 2026; US: December 18, 2026), and an optional watched checklist saved locally in your browser
+- **Road to Doomsday:** a curated list of 19 titles (15 movies and 4 TV series: WandaVision, Agatha All Along, VisionQuest, and Loki) presented in one combined watch order on the website, a live countdown to the film's release (France: December 16, 2026; US: December 18, 2026), and an optional watched checklist saved locally in your browser
 - Automatic weekly updates through GitHub Actions
 
 **Note:** Stremio handles movies and TV shows as separate catalog types. The website displays the combined MCU timeline and Road to Doomsday watch guide, but Stremio presents separate movie and TV show rows. Ordering depends on the upstream data and may be incomplete or outdated. This addon does **not** provide streams, video files, subtitles, or links to watch copyrighted material.
 
-## What's new in v1.2.0
+## What's new in v1.3.0
 
-**WandaVision (2021) is now included in Road to Doomsday** on both the website and the Stremio addon. It appears immediately after *Avengers: Endgame* and before *Loki* in the combined watch order.
+**Road to Doomsday has been refreshed for November 2026.** The watchlist now includes **19 titles: 15 movies and 4 TV series**.
 
-- **16 titles total:** 14 movies and 2 TV shows (*WandaVision* and *Loki*).
-- Updated website watchlist, progress counter, and Doom-themed event overview.
-- The **Road to Doomsday • TV Shows** catalog now includes both series, with the recommendation to watch *Loki* seasons 1 and 2.
-- Existing installation URLs and the other six Marvel collections are unchanged.
-- The visual countdown remains on the website.
+- **Agatha All Along (2024)** and **VisionQuest (2026)** follow *WandaVision* to complete the connected TV trilogy.
+- **Spider-Man: Brand New Day (2026)** follows *Spider-Man: No Way Home*.
+- The original Disney+ [Countdown to Doomsday](https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday) recommends 15 titles. Our four additional picks (*WandaVision*, *Agatha All Along*, *VisionQuest*, *Brand New Day*) are **fan-curated additions**, not an official Marvel requirement.
+- The website, movie catalog, series catalog, and watch-progress counters have all been updated; the Doom-green theme is preserved.
+- Existing manifest URLs remain unchanged and watched-status checkmarks are retained on the same browser.
 
-For detailed release notes, see [CHANGELOG.md](CHANGELOG.md).
+Read the full [changelog](CHANGELOG.md) for release history.
 
 ## Install in Stremio
 
@@ -78,13 +78,13 @@ The workflow runs on every push to `main` and once a week. GitHub Pages must be 
 - `scripts/build.test.mjs` — automated tests
 - `scripts/serve.mjs` — local preview server
 - `site/index.html` — English configuration interface, unified watch guide, countdown and MCU timeline
-- `data/road-to-doomsday.json` — curated 16-title Road to Doomsday order; movie/series entries and release dates
+- `data/road-to-doomsday.json` — curated 19-title Road to Doomsday order; movie/series entries and release dates
 - `dist/road.json` — generated web watchlist (movies and TV shows mixed)
 - `.github/workflows/pages.yml` — GitHub Pages CI/CD workflow
 - `fixtures/catalogs.json` — sample data for local tests
 - `dist/` — generated output, not committed to Git
 
-Road to Doomsday is a fan-edited viewing selection, not an official Marvel Studios timeline, based on a community suggestion and [this Konbini article](https://www.konbini.com/popculture/les-films-et-series-marvel-a-voir-ou-a-revoir-avant-de-decouvrir-avengers-doomsday/). For **Loki**, the guide recommends seasons 1 and 2, while Stremio exposes the TV show as one entry. **WandaVision** is included as the other TV series in the Road to Doomsday lineup. The progress checklist only tracks the visitor's browser and does not sync with Stremio.
+Road to Doomsday is a **fan-curated watch guide**, not an official Marvel Studios required viewing order. The initial 15-title selection comes from [Disney+'s Countdown to Doomsday](https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday), with four additional editorial picks: *WandaVision*, *Agatha All Along*, *VisionQuest* and *Spider-Man: Brand New Day*. Marvel identifies the first three as a connected trilogy ([Marvel's VisionQuest announcement](https://www.marvel.com/articles/tv-shows/marvel-television-visionquest-release-date)). The guide recommends *Loki* seasons 1 and 2; Stremio represents *Loki* as one series entry. The progress checklist stays on the visitor's browser and does not sync with Stremio.
 
 ## Limitations and acknowledgments
 

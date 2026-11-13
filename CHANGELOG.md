@@ -2,6 +2,25 @@
 
 Notable updates to **Marvel Addon for Stremio**. The addon is an independent, unofficial fan project.
 
+## [1.3.0] — 2026-11-13
+
+### Road to Doomsday watchlist refresh
+- Added **Agatha All Along** (2024), continuing after *WandaVision*.
+- Added **VisionQuest** (2026), completing Marvel's *WandaVision* / *Agatha All Along* / *VisionQuest* trilogy.
+- Added **Spider-Man: Brand New Day** (2026), immediately after *Spider-Man: No Way Home*.
+- Updated to **19 titles**: **15 movies** and **4 TV shows**.
+- Updated catalog metadata, web progress counters, documentation, and offline build tests.
+
+### Editorial note
+The Disney+ [Countdown to Doomsday](https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday) recommends 15 titles. Our watchlist contains the 15 Disney+ selections plus four **unofficial curated additions**: *WandaVision*, *Agatha All Along*, *VisionQuest*, and *Spider-Man: Brand New Day*. This list is not the official Marvel Studios viewing order.
+
+### Compatibility
+- All existing manifest URLs, identifiers, catalog IDs, and six pre-existing collections remain unchanged.
+- The browser watch-progress record is retained, keyed by IMDb ID.
+- Road to Doomsday's two Stremio catalog rows update automatically after the GitHub Pages build. Stremio may need a refresh to retrieve the new static data.
+- Website: https://thespookiechaa.github.io/Marvel-Addon-for-Stremio/#road-to-doomsday
+- Road-only manifest: https://thespookiechaa.github.io/Marvel-Addon-for-Stremio/p/64/manifest.json
+
 ## [1.2.0] — 2026-10-23
 
 ### Added
