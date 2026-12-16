@@ -35,7 +35,7 @@ test('generates manifests and catalogs using demo data',async()=>{
   assert.ok(roadOnly.catalogs.every(c=>c.name.startsWith('Road to Doomsday')));
   const everything=(await read('p/127/manifest.json'));
   assert.equal(everything.catalogs.length,manifest.catalogs.length+2);
-  assert.equal(everything.version,'1.4.0');
+  assert.equal(everything.version,'1.4.1');
   assert.equal(everything.stremioAddonsConfig.signature,manifest.stremioAddonsConfig.signature);
   const films=await read('catalog/movie/marvel-chronological-movie.json');
   const series=await read('catalog/series/marvel-chronological-series.json');
@@ -74,11 +74,13 @@ test('generates manifests and catalogs using demo data',async()=>{
   assert.equal(road.officialPlaylist,'https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday');
   const builtHtml=await readFile(path.join(root,'dist','index.html'),'utf8');
   const doomCss=await readFile(path.join(root,'dist','road-doom.css'),'utf8');
-  assert.match(builtHtml, /road-doom\.css\?v=1\.4\.0/);
+  assert.match(builtHtml, /road-doom\.css\?v=1\.4\.1/);
   assert.ok(builtHtml.includes("fetch(new URL('road.json?v=1.3.1',base), {cache:'no-store'})"));
   assert.ok(builtHtml.includes("fetch(new URL('stats.json?v=1.3.1',base), {cache:'no-store'})"));
   assert.ok(builtHtml.includes("fetch(new URL('timeline.json?v=1.3.1',base), {cache:'no-store'})"));
   assert.match(builtHtml, /19 titles/);
+  assert.match(builtHtml, /DOOMSDAY EDITION/);
+  assert.match(builtHtml, /multiverse is under siege/i);
   assert.match(builtHtml, /THE WAIT IS OVER • DOOMSDAY IS HERE/);
   assert.match(builtHtml, /NOW IN CINEMAS/);
   assert.match(builtHtml, /COMING TO CINEMAS/);

@@ -2,6 +2,13 @@
 
 Notable updates to **Marvel Addon for Stremio**. The addon is an independent, unofficial fan project.
 
+## [1.4.1] — 2026-12-16
+
+### Visual refresh
+- Extended the Doctor Doom-inspired emerald, smoke, and weathered-steel visual identity across the entire addon website.
+- Restyled the main hero, navigation, collection configuration panels, install actions, MCU timeline cards, and footer.
+- Preserved the Road to Doomsday watch order, checked-title progress, catalog data, manifest IDs, and installation links.
+
 ## [1.4.0] — 2026-12-16
 
 ### Updated for the theatrical release

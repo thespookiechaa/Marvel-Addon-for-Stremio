@@ -1,4 +1,4 @@
-# Marvel Addon for Stremio (v1.4.0)
+# Marvel Addon for Stremio (v1.4.1)
 
 An unofficial, configurable **Marvel catalog addon for Stremio**, hosted as static files on GitHub Pages. No Deno server, API keys, npm dependencies, or video streams required.
 
@@ -19,7 +19,11 @@ The catalog data is based on [joaogonp/addon-marvel](https://github.com/joaogonp
 
 **Note:** Stremio handles movies and TV shows as separate catalog types. The website displays the combined MCU timeline and Road to Doomsday watch guide, but Stremio presents separate movie and TV show rows. Ordering depends on the upstream data and may be incomplete or outdated. This addon does **not** provide streams, video files, subtitles, or links to watch copyrighted material.
 
-## What's new in v1.4.0
+## What's new in v1.4.1
+
+**Doomsday visual refresh:** Extended the Doctor Doom-inspired emerald, smoke, and steel art direction across the entire website — including the main hero, navigation, catalog configuration panels, install buttons, MCU timeline cards, and footer. The Road to Doomsday watch order and its progress remain unchanged.
+
+### Changes introduced in v1.4.0
 
 **Avengers: Doomsday is now in cinemas in France.** The pre-release countdown has been replaced with a cinematic release-status panel. It shows **NOW IN CINEMAS** for France and automatically switches to the US release status, changing to **NOW IN CINEMAS** on December 18, 2026. The 19-title watch order, checked-title progress, Stremio catalogs, and installation URLs are unchanged.
 

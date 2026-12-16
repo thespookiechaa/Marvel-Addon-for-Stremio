@@ -1,6 +1,6 @@
 {
   "name": "Marvel-Addon-for-Stremio",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "private": true,
   "type": "module",
   "description": "Static configurable Marvel addon for Stremio, hosted on GitHub Pages.",

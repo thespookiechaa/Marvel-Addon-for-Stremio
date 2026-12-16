@@ -90,7 +90,7 @@ export function selectCatalogs(normalized, mask) {
 export function manifestFor(catalogs, mask) {
   return {
     id: `com.marvel.catalogs.stremio.${mask}`,
-    version: '1.4.0',
+    version: '1.4.1',
     name: 'Marvel Addon for Stremio',
     description: 'Customizable Marvel catalogs and Road to Doomsday watch order. No video streams included.',
     resources: ['catalog'],
