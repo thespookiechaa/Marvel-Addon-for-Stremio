@@ -2,6 +2,14 @@
 
 Notable updates to **Marvel Addon for Stremio**. The addon is an independent, unofficial fan project.
 
+## [1.4.0] — 2026-12-16
+
+### Updated for the theatrical release
+- Replaced the pre-release countdown with a **NOW IN CINEMAS** event panel for the French theatrical premiere of *Avengers: Doomsday*.
+- Retained a France / US region switch; the status automatically changes to **NOW IN CINEMAS** when each region reaches its official release date (France: December 16; US: December 18, 2026).
+- Updated the page's event copy and metadata while preserving the Doctor Doom-inspired emerald-and-steel art direction.
+- Preserved the 19-title watch order, local watched progress, Stremio catalog IDs, and all installation URLs.
+
 ## [1.3.1] — 2026-11-13
 
 ### Fixed

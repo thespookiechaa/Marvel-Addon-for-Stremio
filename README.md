@@ -1,4 +1,4 @@
-# Marvel Addon for Stremio (v1.3.1)
+# Marvel Addon for Stremio (v1.4.0)
 
 An unofficial, configurable **Marvel catalog addon for Stremio**, hosted as static files on GitHub Pages. No Deno server, API keys, npm dependencies, or video streams required.
 
@@ -14,12 +14,16 @@ The catalog data is based on [joaogonp/addon-marvel](https://github.com/joaogonp
 - Stremio `movie` and `series` catalogs using IMDb identifiers, designed to work alongside your other Stremio addons
 - Pagination (100 titles per page; `skip=100` and other routes)
 - A web-based MCU watch-order guide showing movies and TV shows together
-- **Road to Doomsday:** a curated list of 19 titles (15 movies and 4 TV series: WandaVision, Agatha All Along, VisionQuest, and Loki) presented in one combined watch order on the website, a live countdown to the film's release (France: December 16, 2026; US: December 18, 2026), and an optional watched checklist saved locally in your browser
+- **Road to Doomsday:** a curated list of 19 titles (15 movies and 4 TV series: WandaVision, Agatha All Along, VisionQuest, and Loki) presented in one combined watch order on the website, a regional theatrical release status panel, and an optional watched checklist saved locally in your browser
 - Automatic weekly updates through GitHub Actions
 
 **Note:** Stremio handles movies and TV shows as separate catalog types. The website displays the combined MCU timeline and Road to Doomsday watch guide, but Stremio presents separate movie and TV show rows. Ordering depends on the upstream data and may be incomplete or outdated. This addon does **not** provide streams, video files, subtitles, or links to watch copyrighted material.
 
-## What's new in v1.3.1
+## What's new in v1.4.0
+
+**Avengers: Doomsday is now in cinemas in France.** The pre-release countdown has been replaced with a cinematic release-status panel. It shows **NOW IN CINEMAS** for France and automatically switches to the US release status, changing to **NOW IN CINEMAS** on December 18, 2026. The 19-title watch order, checked-title progress, Stremio catalogs, and installation URLs are unchanged.
+
+### Changes introduced in v1.3.1
 
 **Cache refresh fix:** The watchlist, MCU timeline, and source statistics now bypass stale browser caches. This corrects the issue where the website displayed the updated 19-title description while still showing the previous 16-title checklist. Your watched titles stay saved in the browser.
 

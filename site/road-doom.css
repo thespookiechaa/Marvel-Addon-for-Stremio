@@ -477,3 +477,46 @@
   .road-feature .region-button { transition: none; }
   .road-feature .road-entry:hover { transform: none; }
 }
+
+
+/* Post-premiere release status replaces the pre-release countdown. */
+.road-feature .release-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 190px;
+  gap: 18px;
+}
+.road-feature .release-status-wrap {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 8px;
+}
+.road-feature .release-status-wrap strong {
+  color: #e4f5df;
+  font-family: Impact, "Arial Narrow", "Arial Black", sans-serif;
+  font-size: clamp(26px, 3.2vw, 42px);
+  font-weight: 900;
+  letter-spacing: .015em;
+  line-height: 1.05;
+  text-shadow: 0 0 24px rgba(111, 211, 154, .22);
+}
+.road-feature .release-led {
+  width: 11px;
+  height: 11px;
+  flex: 0 0 11px;
+  border-radius: 50%;
+  background: #79e49c;
+  box-shadow: 0 0 8px #79e49c, 0 0 22px rgba(121, 228, 156, .72);
+}
+.road-feature #release-note {
+  color: #b6c8ba;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+@media (max-width: 460px) {
+  .road-feature .release-panel { min-height: 165px; }
+  .road-feature .release-status-wrap strong { font-size: clamp(25px, 8vw, 34px); }
+}
